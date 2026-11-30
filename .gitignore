@@ -1,0 +1,11 @@
+build/
+Debug/
+output/
+c_cpp_properties.json
+launch.json
+tasks.json
+*.exe
+
+.vscode/
+
+!settings.json
